@@ -1,0 +1,6 @@
+
+{
+  "name": "Daily Motivation Quotes",
+  "description": "A modern, minimalist web app that displays a new motivational quote each day on a beautiful, animated pastel gradient background. Features automatic light/dark mode, a theme toggle, and a clean, responsive card-based design.",
+  "requestFramePermissions": []
+}
